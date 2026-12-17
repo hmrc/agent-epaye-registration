@@ -2,7 +2,7 @@ import sbt.*
 
 object AppDependencies {
   lazy val hmrcMongoVersion = "2.14.0"
-  lazy val bootstrapVersion = "10.9.0"
+  lazy val bootstrapVersion = "10.10.0"
 
   lazy val compileDeps: Seq[ModuleID] = Seq(
     "org.typelevel"     %% "cats-core"                 % "2.13.0",
